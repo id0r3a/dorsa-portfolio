@@ -1,0 +1,61 @@
+import type { SkillCategory } from "@/app/_types";
+
+export const skillCategories: SkillCategory[] = [
+  {
+    id: "backend",
+    name: "Backend",
+    icon: "⚙️",
+    gradient: "from-cyan-500/20 to-blue-600/20",
+    iconBg: "bg-cyan-500/10 text-cyan-400",
+    skills: [
+      "C#",
+      ".NET 8",
+      "ASP.NET Core Web API",
+      "Entity Framework Core",
+      "SQL Server",
+      "JWT Authentication",
+      "Clean Architecture",
+      "REST APIs",
+    ],
+  },
+  {
+    id: "frontend",
+    name: "Frontend",
+    icon: "🎨",
+    gradient: "from-violet-500/20 to-purple-600/20",
+    iconBg: "bg-violet-500/10 text-violet-400",
+    skills: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+    ],
+  },
+  {
+    id: "database",
+    name: "Database",
+    icon: "🗄️",
+    gradient: "from-emerald-500/20 to-teal-600/20",
+    iconBg: "bg-emerald-500/10 text-emerald-400",
+    skills: ["SQL Server", "SQLite"],
+  },
+  {
+    id: "tools",
+    name: "Tools & DevOps",
+    icon: "🛠️",
+    gradient: "from-orange-500/20 to-amber-600/20",
+    iconBg: "bg-orange-500/10 text-orange-400",
+    skills: [
+      "Git",
+      "GitHub",
+      "Azure DevOps",
+      "Visual Studio",
+      "VS Code",
+      "Postman",
+      "Swagger",
+    ],
+  },
+];
